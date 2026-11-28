@@ -1,28 +1,28 @@
 class Loadbench < Formula
   desc "Zero-compile Rust load testing engine for AI-driven testing and CI/CD regression gates"
   homepage "https://loadbench.dev"
-  version "0.2.1"
+  version "0.3.0"
   license "Proprietary"
 
   on_macos do
     on_arm do
-      url "https://github.com/rkl1975/loadbench/releases/download/v0.2.1/loadbench-v0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "9dd8c42e978c4da6f9c0f820c08b89be0ba56a2bf449381a044ce80ea1e7fdc1"
+      url "https://github.com/rkl1975/loadbench/releases/download/v0.3.0/loadbench-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d97c94d6309465e60bce867fc5b3102e57f9e20c7429868fdb4893c2e78b1043"
     end
     on_intel do
-      url "https://github.com/rkl1975/loadbench/releases/download/v0.2.1/loadbench-v0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "a0db1f7431465acdbee0f849c975787f6d76763e048438eec82f16806e730223"
+      url "https://github.com/rkl1975/loadbench/releases/download/v0.3.0/loadbench-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "7192b751b1f643aa2c3107aab2ee1e280aeb2c90d348646fde0e9068c1e0c172"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rkl1975/loadbench/releases/download/v0.2.1/loadbench-v0.2.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "342d8a18a39efa79f40c57b6484a488cc891624f6bf94b713b626cfac3da230c"
+      url "https://github.com/rkl1975/loadbench/releases/download/v0.3.0/loadbench-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f438b4a0ad340ffe55464627f025520eac657b8853f80b6ce649d849889d63fb"
     end
     on_intel do
-      url "https://github.com/rkl1975/loadbench/releases/download/v0.2.1/loadbench-v0.2.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "39256b8cc3c3e4a124ac815a2e4f802e07242e3a19702266b4330c5db5b713d0"
+      url "https://github.com/rkl1975/loadbench/releases/download/v0.3.0/loadbench-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1b30c18933338dbc6da6eae62c9f9ed572444990d030fa973b145c86b50b0623"
     end
   end
 
