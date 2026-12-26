@@ -1,28 +1,28 @@
 class Loadbench < Formula
-  desc "Zero-compile Rust load testing engine for AI-driven testing and CI/CD regression gates"
+  desc "Single-binary Rust load testing engine for CI gates, AI/LLM, and clusters"
   homepage "https://loadbench.dev"
-  version "0.3.0"
-  license "Proprietary"
+  version "1.0.0"
+  license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/rkl1975/loadbench/releases/download/v0.3.0/loadbench-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d97c94d6309465e60bce867fc5b3102e57f9e20c7429868fdb4893c2e78b1043"
+      url "https://github.com/rkl1975/loadbench/releases/download/v1.0.0/loadbench-v1.0.0-aarch64-apple-darwin.tar.gz"
+      sha256 "a5fc17d4aed26cab9594c7ad5bef5a4f7c3b4814668e3dc59a7422d500751db4"
     end
     on_intel do
-      url "https://github.com/rkl1975/loadbench/releases/download/v0.3.0/loadbench-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "7192b751b1f643aa2c3107aab2ee1e280aeb2c90d348646fde0e9068c1e0c172"
+      url "https://github.com/rkl1975/loadbench/releases/download/v1.0.0/loadbench-v1.0.0-x86_64-apple-darwin.tar.gz"
+      sha256 "b4f95ccc9098a112e25884b0eadd49862668858f0c3193298d3602764efb98a6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rkl1975/loadbench/releases/download/v0.3.0/loadbench-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f438b4a0ad340ffe55464627f025520eac657b8853f80b6ce649d849889d63fb"
+      url "https://github.com/rkl1975/loadbench/releases/download/v1.0.0/loadbench-v1.0.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ac854b635a626a709a8ad4a76c25c3643c016599119ac71d59931f5a80602c76"
     end
     on_intel do
-      url "https://github.com/rkl1975/loadbench/releases/download/v0.3.0/loadbench-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1b30c18933338dbc6da6eae62c9f9ed572444990d030fa973b145c86b50b0623"
+      url "https://github.com/rkl1975/loadbench/releases/download/v1.0.0/loadbench-v1.0.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8865398a393500446e2b7d4c7baf9bc06a78ec284543010cdef367aa1f2144d1"
     end
   end
 
